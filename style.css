@@ -1,12 +1,12 @@
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: Arial, sans-serif;    /* text style, background color */
     font-size: 16px;
     background-color: #6b9bc5;
     margin: 0;
 }
 
-.banner {
+.banner {    /* banner format, prevent stretching */
     width: 100%;
     height: auto;
     display: block;
@@ -15,7 +15,7 @@ body {
 #nav-menu {
     background-color: #174b78;
 }
-
+/* Removes bullets, lines up the navigation links and adds flexbox */
 #nav-menu ul {
     list-style-type: none;
     margin: 0;
@@ -25,17 +25,17 @@ body {
     flex-wrap: wrap;
 }
 
-#nav-menu li {
+#nav-menu li {    /* adds spacing */
     padding: 1em;
 }
 
-#nav-menu a {
+#nav-menu a {    /* text style */
     color: white;
     text-decoration: none;
     font-weight: bold;
 }
 
-#nav-menu a:hover {
+#nav-menu a:hover {    /* Underlines links when hovered over */
     text-decoration: underline;
 }
 
@@ -44,7 +44,7 @@ main a {
     text-decoration: none;
 }
 
-main {
+main {        /* format and style */
     background-color: white;
     width: 85%;
     max-width: 1100px;
@@ -54,7 +54,7 @@ main {
     box-sizing: border-box;
 }
 
-h1 {
+h1 {    /* header color */
     color: #174b78;
 }
 
@@ -67,59 +67,90 @@ h2 {
 }
 
 .home-images {
-    display: flex;
+    display: flex;        /* formatting */
     gap: 1em;
     margin-top: 2em;
 }
 
-.home-images img {
+.home-images img {    /* home page image size and format */
     width: 33.33%;
     height: 180px;
     object-fit: cover;
 }
+/* images and text alignment */
+.roleplay-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 2em;
+}
+
+.roleplay-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.roleplay-images {    /*Breanna Taylor*/
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 35%; /*makes smaller*/
+    gap: 1em;
+    min-width: 0;
+}
+
+.roleplay-images img {
+    width: 100%;
+    height: auto;
+}
 
 .side-by-side {
     display: flex;
-    align-items: center;
+    align-items: flex-start; /*Breanna Taylor advice*/
     gap: 2em;
     margin: 1.5em 0;
 }
 
-.side-by-side > * {
+.side-by-side > div {    /* Alignment */
+    flex: 1;
+    min-width: 0;
+}
+.side-by-side > img,
+.side-by-side > figure {
     flex: 1;
     min-width: 0;
 }
 
 .side-image {
-    width: 100%;
+    width: 100%;    /* Alignment and sizse*/
     max-width: 450px;
     height: auto;
     display: block;
     margin: auto;
 }
-.building-images {
-    display: flex;
+.building-images {    /* Alignment and flexbox*/
+    display: flex;    
     justify-content: center;
     align-items: center;
     gap: 2em;
     margin: 1.5em 0;
 }
-.building-images img {
+.building-images img {    /* formatting and size*/
     width: 45%;
     max-width: 450px;
     height: auto;
     display: block;
-}figure {
+}
+
+figure {    /* Removes default margins around the figure */
     margin: 0;
 }
 
-figcaption {
+figcaption {    /* font formatting and size*/
     font-size: 14px;
     text-align: center;
     margin-top: .5em;
 }
 
-.map-image {
+.map-image {    /* map image formatting and size*/
     display: block;
     width: 100%;
     max-width: 850px;
@@ -127,13 +158,13 @@ figcaption {
     margin: 1em auto;
 }
 
-.pass-layout {
+.pass-layout {    /* alignment and flexbox */
     display: flex;
     align-items: flex-start;
     gap: 2em;
 }
 
-.gamepasses-image {
+.gamepasses-image {    /* Controls the game passes image size and prevent stretching*/
     width: 35%;
     max-width: 360px;
     height: auto;
@@ -145,7 +176,7 @@ footer {
     color: white;
 }
 
-@media screen and (max-width: 800px) {
+@media screen and (max-width: 800px) {    /* adjust content for smaller screen */
     main {
         width: 92%;
         padding: 1.5em;
@@ -171,7 +202,10 @@ footer {
     }
 }
 
-@media screen and (max-width: 550px) {
+@media screen and (max-width: 550px) {    
+    .roleplay-layout {   /*Jett watts advice*/
+        flex-direction: column;
+    }/* adjust content for even smaller */
     #nav-menu ul {
         flex-direction: column;
         text-align: center;
@@ -194,10 +228,15 @@ footer {
         flex-direction: column;
     }
 
-    .building-images img {
+    .building-images img {    /* Makes building-images fill available width */
         width: 100%;
-    }    main {
+    }    main {    /* Adjusts the main content size on smaller screens */
         width: 95%;
         padding: 1em;
+    }
+}
+@media screen and (max-width: 360px) {    /* adjust content for even smaller */
+   /* .roleplay-images {
+        grid-template-columns: 1fr;    /* Makes the images display in one column */
     }
 }
