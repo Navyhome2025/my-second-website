@@ -92,7 +92,7 @@ h2 {
 .roleplay-images {    /*Breanna Taylor*/
     display: flex;
     flex-direction: column;
-    flex: 1;
+    flex: 0 0 35%; /*makes smaller*/
     gap: 1em;
     min-width: 0;
 }
