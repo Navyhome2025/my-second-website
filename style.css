@@ -90,12 +90,17 @@ h2 {
 
 .side-by-side {
     display: flex;
-    align-items: center;
+    align-items: flex-start; /*Breanna Taylor advice*/
     gap: 2em;
     margin: 1.5em 0;
 }
 
-.side-by-side > * {    /* Alignment */
+.side-by-side > div {    /* Alignment */
+    flex: 1;
+    min-width: 0;
+}
+.side-by-side > img,
+.side-by-side > figure {
     flex: 1;
     min-width: 0;
 }
