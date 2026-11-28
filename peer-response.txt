@@ -2,4 +2,4 @@ Adam Tandy: Missing image on building page
 
 Breanna Taylor:Align images on job and roleplay pages, Bold titles on gamepasses page
 
-Jet Watts:
+Jet Watts: Gamespasses page image scales small, banner linking to homepage may be nice
