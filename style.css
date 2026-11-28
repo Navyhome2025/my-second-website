@@ -77,15 +77,29 @@ h2 {
     height: 180px;
     object-fit: cover;
 }
-/* Displays role-play images in a grid */
-.roleplay-images {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
+/* images and text alignment */
+.roleplay-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 2em;
+}
+
+.roleplay-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.roleplay-images {    /*Breanna Taylor*/
+    display: flex;
+    flex-direction: column;
+    flex: 1;
     gap: 1em;
+    min-width: 0;
 }
 
 .roleplay-images img {
     width: 100%;
+    height: auto;
 }
 
 .side-by-side {
@@ -188,7 +202,10 @@ footer {
     }
 }
 
-@media screen and (max-width: 550px) {    /* adjust content for even smaller */
+@media screen and (max-width: 550px) {    
+    .roleplay-layout {   /*Jett watts advice*/
+        flex-direction: column;
+    }/* adjust content for even smaller */
     #nav-menu ul {
         flex-direction: column;
         text-align: center;
@@ -219,7 +236,7 @@ footer {
     }
 }
 @media screen and (max-width: 360px) {    /* adjust content for even smaller */
-    .roleplay-images {
+   /* .roleplay-images {
         grid-template-columns: 1fr;    /* Makes the images display in one column */
     }
 }
