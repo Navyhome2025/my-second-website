@@ -170,7 +170,7 @@ figcaption {    /* font formatting and size*/
 
 .gamepasses-image {    /* Controls the game passes image size and prevent stretching*/
     width: 35%;
-    max-width: 360px;
+    max-width: 550px;
     height: auto;
 }
 
