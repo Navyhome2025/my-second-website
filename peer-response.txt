@@ -2,7 +2,7 @@ Adam Tandy: Missing image on building page
 Error even when I try new images instead, still working on it
 
 Breanna Taylor:Align images on job and roleplay pages, Bold titles on gamepasses page
-I aligned images on roleplay page, cut backpack image in half because it was long, and bolded the gamepass names on the gamepass page, still need to align images on job page
+I aligned images on roleplay page, cut backpack image in half because it was long, and bolded and colored the gamepass names on the gamepass page, still need to align images on job page
 
 Jet Watts: Gamespasses page image scales small, banner linking to homepage may be nice
 
