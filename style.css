@@ -244,10 +244,3 @@ footer {
         grid-template-columns: 1fr;    /* Makes the images display in one column */
     }
 }
-
-.side-by-side img {
-    display: block;
-    width: 100%;
-    max-width: 450px;
-    height: auto;
-}
