@@ -118,10 +118,13 @@ h2 {
     min-width: 0;
 }
 
-.side-by-side > div > h2 { /*for aligning the images on job page*/
-    margin-top: 0;
+.side-by-side > img { /*Advice, align images on jobs page*/
+    margin-top: 2em;
 }
 
+.side-by-side > figure {
+    margin-top: 2em;
+}
 .side-by-side > p {
     flex: 1;
     min-width: 0;
