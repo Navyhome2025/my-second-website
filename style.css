@@ -118,7 +118,7 @@ h2 {
     min-width: 0;
 }
 
-.side-by-side > div > h2 {
+.side-by-side > div > h2 { /*for aligning the images on job page*/
     margin-top: 0;
 }
 
