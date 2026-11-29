@@ -117,6 +117,12 @@ h2 {
     flex: 1;
     min-width: 0;
 }
+
+.side-by-side > p {
+    flex: 1;
+    min-width: 0;
+}
+
 .side-by-side > img,
 .side-by-side > figure {
     flex: 1;
