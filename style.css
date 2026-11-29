@@ -118,8 +118,6 @@ h2 {
     min-width: 0;
 }
 
-.side-by-side > figure { /*Advice align images*/
-    margin-top: 2em;
 }
 .side-by-side > p {
     flex: 1;
