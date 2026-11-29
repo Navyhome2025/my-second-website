@@ -118,11 +118,7 @@ h2 {
     min-width: 0;
 }
 
-.side-by-side > img { /*Advice, align images on jobs page*/
-    margin-top: 2em;
-}
-
-.side-by-side > figure {
+.side-by-side > figure { /*Advice align images*/
     margin-top: 2em;
 }
 .side-by-side > p {
