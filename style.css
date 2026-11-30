@@ -246,9 +246,13 @@ footer {
         padding: 1em;
     }
 }
-@media screen and (max-width: 360px) {    /* adjust content for even smaller */
-   /* .roleplay-images {
-        grid-template-columns: 1fr;    /* Makes the images display in one column */
-    }
+@media screen and (max-width: 360px) {
+    /* .roleplay-images {
+        grid-template-columns: 1fr;
+    } */
 }
 
+.job-levels-figure .side-image {
+    position: relative;
+    left: 1em;
+}
