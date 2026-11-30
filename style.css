@@ -129,9 +129,6 @@ h2 {
     flex: 1;
     min-width: 0;
 }
-.side-by-side > figure { /*Advice align images on jobs page*/
-    margin-left: 2em;
-}
 
 .side-image {
     width: 100%;    /* Alignment and sizse*/
