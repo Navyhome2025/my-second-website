@@ -251,8 +251,3 @@ footer {
         grid-template-columns: 1fr;
     } */
 }
-
-.job-levels-figure .side-image {
-    position: relative;
-    left: 1em;
-}
