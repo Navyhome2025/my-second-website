@@ -251,3 +251,8 @@ footer {
         grid-template-columns: 1fr;    /* Makes the images display in one column */
     }
 }
+
+/* Align images on Jobs page */
+.jobs-alignment {
+    align-items: center;
+}
